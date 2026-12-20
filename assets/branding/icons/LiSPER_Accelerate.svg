@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-labelledby="title">
+  <title id="title">LiSPER Accelerate</title>
+  <path fill="#ff542c" d="M0 0H256V256H0Z"/>
+  <g transform="matrix(1 0 -.22 1 19 0)">
+    <path fill="#191716" d="M37 53H48V165H37ZM55 53H60V165H55Z"/>
+    <path fill="#fff6dd" d="M67 53H108V165H175L140 201H37V173H67ZM184 115H222V201H184Z"/>
+    <path fill="#191716" d="M203 44L168 103H238Z"/>
+    <path fill="none" stroke="#ff542c" stroke-width="4" d="M203 44V83L168 103M203 83L238 103"/>
+  </g>
+</svg>

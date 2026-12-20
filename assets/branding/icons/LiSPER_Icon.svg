@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" role="img" aria-labelledby="title">
+  <title id="title">LiSPER Li monogram with a tetrahedron above the i</title>
+  <rect width="256" height="256" fill="#fff"/>
+  <g fill="#000">
+    <path d="M44 64.5H88V175.5Q88 188.5 101 188.5H166.5V204L152 221H70Q44 221 44 195Z"/>
+    <path d="M181 125H224V221H181Z"/>
+  </g>
+  <path d="M201.5 58L171.5 110H231.5Z M201.5 58V93L171.5 110M201.5 93L231.5 110"
+        fill="none" stroke="#000" stroke-width="3" stroke-linejoin="miter"/>
+</svg>

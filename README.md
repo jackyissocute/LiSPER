@@ -49,6 +49,6 @@ These are planned experiments. The [experimental overview](02_experimental_valid
 | [Reference library](04_reference_library/) | Literature and source notes |
 | [Outputs and communication](05_outputs_and_communication/) | Figures, manuscript planning, presentations, and milestones |
 | [Project operations](06_project_operations/) | Guides, scripts, and intake files |
-| [Branding](assets/branding/) | LiSPER wordmark |
+| [Branding](assets/branding/) | LiSPER banner and square logos |
 
 Raw simulation data and archived inputs remain in their source folders. Proposal and application files are maintained outside this repository.

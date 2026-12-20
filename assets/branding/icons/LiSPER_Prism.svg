@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-labelledby="title">
+  <title id="title">LiSPER Prism</title>
+  <defs>
+    <linearGradient id="face" x2="0.25" y2="1">
+      <stop stop-color="#856bff"/><stop offset="1" stop-color="#4134d2"/>
+    </linearGradient>
+  </defs>
+  <rect width="256" height="256" rx="56" fill="#eceaff"/>
+  <path fill="#201269" d="M40 66L78 51L96 65V159H143L161 174V199L131 211H58L40 196ZM170 119L206 106L224 120V196L188 211L170 196Z"/>
+  <path fill="#aa9eff" d="M170 119L206 106L224 120L188 134Z"/>
+  <path fill="url(#face)" d="M40 66L78 51V159H143V184L113 196H40ZM170 119L206 106V181L170 196Z"/>
+  <path fill="#7560fc" d="M179 37L148 96L185 79Z"/>
+  <path fill="#3521a9" d="M179 37L222 87L185 79Z"/>
+  <path fill="#18b8bd" d="M148 96L185 79L222 87Z"/>
+</svg>

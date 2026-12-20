@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-labelledby="title">
+  <title id="title">LiSPER Seal</title>
+  <circle cx="128" cy="128" r="127" fill="#063f37"/>
+  <g fill="none" stroke="#e7c585">
+    <circle cx="128" cy="128" r="119" stroke-width="1.5"/>
+    <circle cx="128" cy="128" r="111" stroke-width="6" stroke-dasharray="1.2 6.065"/>
+    <path d="M93 43Q128 30 163 43M93 213Q128 226 163 213"/>
+  </g>
+  <path fill="#fff8e5" d="M56 67H120V72C105 73 102 76 102 88V168Q102 181 114 181H122C137 181 144 171 152 151H157L151 188H56V183C71 182 74 179 74 167V88C74 76 71 73 56 72ZM161 117L196 109V169Q196 182 208 183V188H161V183Q172 182 172 169V133Q172 122 161 122Z"/>
+  <path d="M183 59L160 98H206ZM183 59V85L160 98M183 85L206 98" fill="none" stroke="#f5cf83" stroke-width="3.5"/>
+</svg>

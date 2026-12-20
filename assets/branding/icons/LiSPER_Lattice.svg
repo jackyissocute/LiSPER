@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-labelledby="title">
+  <title id="title">LiSPER Lattice</title>
+  <defs>
+    <pattern id="grid" width="16" height="16" patternUnits="userSpaceOnUse">
+      <circle cx="8" cy="8" r="1" fill="#496e98"/>
+    </pattern>
+  </defs>
+  <path fill="#07224b" d="M0 0H256V256H0Z"/>
+  <path fill="url(#grid)" d="M0 0H256V256H0Z"/>
+  <g fill="none" stroke-linejoin="round">
+    <path stroke="#49efe0" stroke-width="1.5" d="M16 24H32M24 16V32M224 24H240M232 16V32M16 232H32M24 224V240M224 232H240M232 224V240"/>
+    <path stroke="#f4fcff" stroke-width="11" d="M56 56V180L76 200H152M80 56V170L86 176H152M184 128V200M208 128V200"/>
+    <path stroke="#52f3e4" stroke-width="4" d="M196 48L160 104H232ZM196 48V84L160 104M196 84L232 104"/>
+  </g>
+  <g fill="#52f3e4">
+    <circle cx="196" cy="48" r="7"/><circle cx="160" cy="104" r="7"/>
+    <circle cx="232" cy="104" r="7"/><circle cx="196" cy="84" r="6"/>
+  </g>
+</svg>
